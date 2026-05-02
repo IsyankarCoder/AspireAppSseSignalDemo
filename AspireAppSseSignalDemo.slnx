@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AspireAppSseSignalDemo.AppHost/AspireAppSseSignalDemo.AppHost.csproj" />
+  <Project Path="AspireAppSseSignalDemo.ServiceDefaults/AspireAppSseSignalDemo.ServiceDefaults.csproj" />
+  <Project Path="SseSignalRApiDemo/SseSignalRApiDemo.csproj" />
+</Solution>
