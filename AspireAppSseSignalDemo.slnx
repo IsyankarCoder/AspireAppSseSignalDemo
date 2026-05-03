@@ -1,4 +1,8 @@
 <Solution>
+  <Project Path="AngularDemoForSseAndSignalr/AngularDemoForSseAndSignalr.esproj">
+    <Build />
+    <Deploy />
+  </Project>
   <Project Path="AspireAppSseSignalDemo.AppHost/AspireAppSseSignalDemo.AppHost.csproj" />
   <Project Path="AspireAppSseSignalDemo.ServiceDefaults/AspireAppSseSignalDemo.ServiceDefaults.csproj" />
   <Project Path="SseSignalRApiDemo/SseSignalRApiDemo.csproj" />
